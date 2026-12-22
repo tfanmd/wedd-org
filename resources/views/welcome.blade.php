@@ -21,87 +21,86 @@
 
 <body class="bg-slate-50 text-slate-800 antialiased">
 
-    <div class="bg-indigo-950 text-indigo-100 text-xs py-2">
-        <div class="max-w-7xl mx-auto px-6 flex justify-between tracking-wider font-medium">
-            <span>Pelayanan Kesehatan Terpadu Tingkat RW</span>
-            <span>Sangkuriang, Bandung</span>
-        </div>
-    </div>
-
-    <header class="bg-white/80 backdrop-blur-md border-b border-slate-200 sticky top-0 z-50">
+    <header class="bg-white/90 backdrop-blur-md border-b border-slate-100 sticky top-0 z-50 transition-all">
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <h1 class="text-xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
-                <span class="text-rose-500 text-2xl"><i class="fa-solid fa-hands-holding-child"></i></span>
-                Posyandu Sangkuriang
-            </h1>
 
-            <nav class="flex items-center gap-6">
+            <div class="flex items-center gap-3">
+                <span class="text-indigo-600 text-2xl"><i class="fa-solid fa-hand-holding-heart"></i></span>
+                <h1 class="text-lg font-extrabold text-slate-900 tracking-tight uppercase">
+                    Sangkuriang
+                </h1>
+            </div>
+
+            <nav class="flex items-center gap-8">
+                <div class="hidden md:flex items-center gap-6 text-xs font-bold tracking-wider text-slate-600">
+                    <a href="#" class="text-indigo-600 border-b-2 border-indigo-600 pb-1">HOME</a>
+                    <a href="#statistik" class="hover:text-indigo-600 transition pb-1">STATISTIK</a>
+                    <a href="#informasi" class="hover:text-indigo-600 transition pb-1">EDUKASI</a>
+                    <a href="#jadwal" class="hover:text-indigo-600 transition pb-1">AGENDA</a>
+                    <a href="#tentang" class="hover:text-indigo-600 transition pb-1">TENTANG</a>
+                </div>
+
                 @if (Route::has('login'))
                     @auth
                         <a href="{{ url('/dashboard') }}"
-                            class="bg-indigo-600 text-white px-5 py-2 rounded-lg text-sm font-bold hover:bg-indigo-700 transition shadow-sm">Masuk
-                            Dashboard</a>
+                            class="w-9 h-9 rounded-full bg-indigo-50 text-indigo-600 flex items-center justify-center hover:bg-indigo-100 transition shadow-sm"
+                            title="Dashboard">
+                            <i class="fa-solid fa-chart-pie text-sm"></i>
+                        </a>
                     @else
                         <a href="{{ route('login') }}"
-                            class="text-indigo-600 font-semibold text-sm hover:text-indigo-800 transition">Portal Petugas
-                            &rarr;</a>
+                            class="w-9 h-9 rounded-full bg-slate-100 text-slate-600 flex items-center justify-center hover:bg-indigo-600 hover:text-white transition shadow-sm"
+                            title="Login Petugas">
+                            <i class="fa-solid fa-user-shield text-sm"></i>
+                        </a>
                     @endauth
                 @endif
             </nav>
         </div>
     </header>
 
-    <div class="bg-gradient-to-br from-indigo-50 via-white to-rose-50 pt-16 pb-28 border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+    <div class="relative min-h-[550px] flex items-center border-b border-slate-200 bg-cover bg-center"
+        style="background-image: url('{{ asset('images/image1.png') }}');">
 
-            <div>
+        <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-900/70 to-transparent z-10"></div>
+
+        <div
+            class="max-w-7xl mx-auto px-6 py-16 w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-20">
+
+            <div class="bg-slate-900/40 backdrop-blur-md p-8 rounded-2xl border border-white/10 shadow-2xl">
                 <span
-                    class="px-3 py-1 bg-rose-100 text-rose-600 text-xs font-bold uppercase tracking-widest rounded-full mb-6 inline-block">Bersama
-                    Mencegah Stunting</span>
-                <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-4 leading-tight">
-                    Kawal Tumbuh Kembang <span class="text-indigo-600">Generasi Masa Depan</span>
+                    class="px-3 py-1 bg-rose-500/20 text-rose-300 text-xs font-bold uppercase tracking-widest rounded-full mb-4 inline-block border border-rose-500/30">
+                    Layanan Terintegrasi
+                </span>
+                <h2 class="text-3xl md:text-4xl font-black text-white mb-2 uppercase tracking-tight">
+                    Manfaat Posyandu
                 </h2>
-                <p class="text-lg text-slate-600 mb-8">
-                    Hadir lebih dekat untuk memantau kesehatan gizi balita, pendampingan ibu hamil, dan kesejahteraan
-                    lansia di lingkungan Sangkuriang.
+                <p class="text-slate-300 text-sm md:text-base mb-6">
+                    Pusat pemantauan tumbuh kembang dan perlindungan kesehatan keluarga secara berkala dilingkungan
+                    Sangkuriang.
                 </p>
 
-                <div class="space-y-5">
-                    <div class="flex items-start gap-4">
-                        <div class="w-10 h-10 rounded-lg bg-indigo-100 flex items-center justify-center shrink-0">
-                            <i class="fa-solid fa-weight-scale text-indigo-600"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-slate-800">Pemantauan Gizi Rutin</h4>
-                            <p class="text-sm text-slate-500 mt-1">Pencatatan berat dan tinggi badan berkala untuk
-                                memastikan anak tumbuh ideal sesuai kurva kesehatan.</p>
-                        </div>
-                    </div>
-
-                    <div class="flex items-start gap-4">
-                        <div class="w-10 h-10 rounded-lg bg-rose-100 flex items-center justify-center shrink-0">
-                            <i class="fa-solid fa-syringe text-rose-600"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-slate-800">Layanan Imunisasi Dasar</h4>
-                            <p class="text-sm text-slate-500 mt-1">Fasilitasi pemberian vaksin dan vitamin A untuk
-                                membangun kekebalan tubuh balita sejak dini.</p>
-                        </div>
-                    </div>
-                </div>
+                <ul class="space-y-3 text-xs md:text-sm text-slate-200">
+                    <li class="flex items-center gap-3">
+                        <span class="text-emerald-400 shrink-0"><i class="fa-solid fa-circle-check"></i></span>
+                        <span>Optimalisasi status gizi dan perbaikan pola asuh tumbuh kembang anak.</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="text-emerald-400 shrink-0"><i class="fa-solid fa-circle-check"></i></span>
+                        <span>Deteksi dini risiko kesehatan bagi ibu hamil, bayi, dan kelompok lansia.</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="text-emerald-400 shrink-0"><i class="fa-solid fa-circle-check"></i></span>
+                        <span>Fasilitasi program imunisasi lengkap guna pencegahan penyakit menular.</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="text-emerald-400 shrink-0"><i class="fa-solid fa-circle-check"></i></span>
+                        <span>Akses informasi, edukasi hidup sehat, serta konseling keluarga berencana.</span>
+                    </li>
+                </ul>
             </div>
 
-            <div class="relative flex justify-center">
-                <div class="absolute inset-0 bg-indigo-200 blur-3xl opacity-30 rounded-full"></div>
-
-                <div
-                    class="relative z-10 w-full max-w-sm aspect-square bg-white rounded-3xl shadow-2xl border border-slate-100 p-8 flex flex-col items-center justify-center text-center transform rotate-2 hover:rotate-0 transition duration-300">
-                    <i class="fa-solid fa-heart-pulse text-7xl text-rose-400 mb-6"></i>
-                    <h3 class="text-2xl font-bold text-slate-800">Posyandu Digital</h3>
-                    <p class="text-slate-500 text-sm mt-2">Transparan, cepat, dan terintegrasi untuk kenyamanan warga
-                        Sangkuriang.</p>
-                </div>
-            </div>
+            <div class="hidden md:block"></div>
 
         </div>
     </div>
@@ -191,7 +190,8 @@
                         </h4>
 
                         <div class="mt-4 space-y-2 text-sm text-slate-500">
-                            <p class="flex items-center gap-3"><i class="fa-regular fa-calendar text-slate-400 w-4"></i>
+                            <p class="flex items-center gap-3"><i
+                                    class="fa-regular fa-calendar text-slate-400 w-4"></i>
                                 {{ \Carbon\Carbon::parse($jadwal->waktu_mulai)->translatedFormat('d F Y') }}</p>
                             <p class="flex items-center gap-3"><i
                                     class="fa-solid fa-location-dot text-slate-400 w-4"></i> {{ $jadwal->lokasi }}</p>
