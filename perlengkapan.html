@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perlengkapan — tendainaja</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="assets/data.js" defer></script>
+    <script src="assets/app.js" defer></script>
+</head>
+<body data-page="catalog" class="bg-white font-sans text-gray-900">
+    <a href="#konten"
+       class="sr-only focus:not-sr-only focus:block focus:p-4 focus:text-blue-800 focus:underline">
+        Lewati ke konten
+    </a>
+
+    <header id="site-header" class="public-header border-b"></header>
+
+    <div class="flex min-h-[calc(100vh-5rem)] flex-col">
+        <main id="konten" tabindex="-1" class="flex-1">
+            <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+                <section class="text-[#293C2A]" aria-labelledby="judul-katalog">
+                    <h1 id="judul-katalog" class="break-words text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
+                        Perlengkapan Event
+                    </h1>
+
+                    <nav id="catalog-filters" aria-label="Kategori perlengkapan" class="mt-5 flex flex-wrap gap-2"></nav>
+
+                    <div id="catalog-grid" class="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
+                </section>
+            </div>
+        </main>
+
+        <footer id="site-footer" class="border-t border-[#D8D0BF] bg-[#F7F3EA] text-[#293C2A]"></footer>
+    </div>
+</body>
+</html>

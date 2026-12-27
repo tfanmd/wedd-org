@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Perlengkapan — tendainaja</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="assets/data.js" defer></script>
+    <script src="assets/app.js" defer></script>
+</head>
+<body data-page="product" class="bg-white font-sans text-gray-900">
+    <a href="#konten"
+       class="sr-only focus:not-sr-only focus:block focus:p-4 focus:text-blue-800 focus:underline">
+        Lewati ke konten
+    </a>
+
+    <header id="site-header" class="public-header border-b"></header>
+
+    <div class="flex min-h-[calc(100vh-5rem)] flex-col">
+        <main id="konten" tabindex="-1" class="flex-1">
+            <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+                <a href="perlengkapan.html"
+                   class="inline-flex min-h-11 items-center gap-2 font-semibold text-[#344632] underline-offset-4 hover:underline
+                          focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#344632]">
+                    <span aria-hidden="true">←</span> Kembali ke katalog
+                </a>
+
+                <section id="product-detail" aria-labelledby="judul-produk"
+                         class="mt-4 grid items-start gap-y-5 text-[#293C2A]
+                                lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:grid-rows-[auto_1fr] lg:gap-x-10"></section>
+            </div>
+        </main>
+
+        <footer id="site-footer" class="border-t border-[#D8D0BF] bg-[#F7F3EA] text-[#293C2A]"></footer>
+    </div>
+</body>
+</html>

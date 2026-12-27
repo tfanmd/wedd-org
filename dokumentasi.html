@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dokumentasi — tendainaja</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="assets/data.js" defer></script>
+    <script src="assets/app.js" defer></script>
+</head>
+<body data-page="projects" class="bg-white font-sans text-gray-900">
+    <a href="#konten"
+       class="sr-only focus:not-sr-only focus:block focus:p-4 focus:text-blue-800 focus:underline">
+        Lewati ke konten
+    </a>
+
+    <header id="site-header" class="public-header border-b"></header>
+
+    <div class="flex min-h-[calc(100vh-5rem)] flex-col">
+        <main id="konten" tabindex="-1" class="flex-1">
+            <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+                <section aria-labelledby="judul-dokumentasi"
+                         class="grid gap-6 text-[#293C2A] lg:grid-cols-[minmax(0,1fr)_minmax(0,3fr)] lg:gap-8 xl:gap-10">
+                    <div class="border-b border-[#D8D0BF] pb-4 lg:border-b-0 lg:pb-0 lg:pt-6">
+                        <h1 id="judul-dokumentasi" class="text-4xl font-bold leading-tight tracking-tight lg:text-3xl xl:text-4xl">
+                            <span class="lg:block">Dokumentasi</span>
+                            <span class="lg:block">Pekerjaan</span>
+                        </h1>
+                        <span aria-hidden="true" class="mt-5 hidden h-0.5 w-10 bg-[#A7654C] lg:block"></span>
+                    </div>
+
+                    <div class="min-w-0 lg:border-l lg:border-[#D8D0BF] lg:pl-8 xl:pl-10">
+                        <div id="projects-list" class="grid gap-y-7 lg:grid-cols-2 lg:gap-10"></div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer id="site-footer" class="border-t border-[#D8D0BF] bg-[#F7F3EA] text-[#293C2A]"></footer>
+    </div>
+</body>
+</html>
